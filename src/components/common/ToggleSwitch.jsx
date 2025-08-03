@@ -8,7 +8,7 @@ const ToggleSwitch = ({ label, isOn, handleToggle }) => {
       </span>
       <div 
         onClick={handleToggle}
-        className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 cursor-pointer ${
+        className={`relative inline-flex h-6 w-11 items-center rounded-full transition-colors focus:outline-none focus:ring-2 focus:ring-primary-light focus:ring-offset-2 cursor-pointer ${
           isOn ? 'bg-primary' : 'bg-gray-300'
         }`}
       >

@@ -7,10 +7,10 @@ import {
   BookmarkIcon,
   GlobeAltIcon,
   PaperClipIcon,
-  ClipboardCheckIcon,
+  ClipboardDocumentCheckIcon,
   ChevronDownIcon,
   ChevronUpIcon
-} from '@heroicons/react/outline';
+} from '@heroicons/react/24/outline';
 
 const Sidebar = ({ collapsed, setCollapsed }) => {
   const [jiraExpanded, setJiraExpanded] = useState(false);
@@ -30,12 +30,12 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
 
   return (
     <div 
-      className={`bg-white shadow-lg h-full overflow-y-auto transition-all duration-300 ${
+      className={`bg-secondary-dark text-white h-full overflow-y-auto transition-all duration-300 ${
         collapsed ? 'w-20' : 'w-64'
       }`}
     >
-      <div className="flex items-center justify-between p-4 border-b">
-        {!collapsed && <h1 className="text-2xl font-bold text-primary">Primus Lite</h1>}
+      <div className="flex items-center justify-between p-4 border-b border-gray-600">
+        {!collapsed && <h1 className="text-2xl font-bold text-primary-light">Primus Lite</h1>}
         <button
           onClick={toggleCollapse}
           className="p-1 rounded-full hover:bg-gray-100 focus:outline-none"
@@ -53,7 +53,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
           <li className="px-4 py-3">
             <Link
               to="/"
-              className="flex items-center text-gray-700 hover:text-primary transition-colors"
+              className="flex items-center text-white hover:text-primary-light hover:bg-secondary-dark transition-colors px-2 py-1 rounded"
             >
               <HomeIcon className="h-6 w-6" />
               {!collapsed && <span className="ml-3">Dashboard</span>}
@@ -143,7 +143,7 @@ const Sidebar = ({ collapsed, setCollapsed }) => {
               to="/my-tasks"
               className="flex items-center text-gray-700 hover:text-primary transition-colors"
             >
-              <ClipboardCheckIcon className="h-6 w-6" />
+              <ClipboardDocumentCheckIcon className="h-6 w-6" />
               {!collapsed && <span className="ml-3">My Tasks</span>}
             </Link>
           </li>

@@ -1,17 +1,17 @@
 import React from 'react';
-import { SearchIcon } from '@heroicons/react/outline';
+import { MagnifyingGlassIcon } from '@heroicons/react/24/outline';
 
 const SearchBar = ({ placeholder, onChange, value }) => {
   return (
     <div className="relative rounded-md shadow-sm">
       <div className="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
-        <SearchIcon className="h-5 w-5 text-gray-400" aria-hidden="true" />
+        <MagnifyingGlassIcon className="h-5 w-5 text-gray-400" aria-hidden="true" />
       </div>
       <input
         type="text"
         value={value}
         onChange={onChange}
-        className="block w-full rounded-md border-gray-300 pl-10 pr-3 py-2 text-sm focus:border-primary focus:ring-primary"
+        className="block w-full rounded-md border-gray-300 pl-10 pr-3 py-2 text-sm focus:border-primary focus:ring-primary-light bg-white text-secondary-dark"
         placeholder={placeholder}
       />
     </div>

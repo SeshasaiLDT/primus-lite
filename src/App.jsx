@@ -10,7 +10,7 @@ function App() {
   const [collapsed, setCollapsed] = useState(false);
 
   return (
-    <div className="flex h-screen overflow-hidden bg-secondary-light">
+    <div className="flex h-screen overflow-hidden bg-white">
       <Sidebar collapsed={collapsed} setCollapsed={setCollapsed} />
       <main className={`flex-1 overflow-x-hidden overflow-y-auto transition-all duration-300 ${collapsed ? 'ml-20' : 'ml-64'}`}>
         <div className="container mx-auto px-6 py-8">
